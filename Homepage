@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dr. Han Cheng | Homepage</title>
+</head>
+<body>
+  <h1>Han Cheng</h1>
+  <p>Urban Development · Architecture · Public Art · Creative City</p>
+
+  <h2>About</h2>
+  <p>Han is an experienced academic researcher and project designer with a strong background in both research and practice. Han has developed expertise in both qualitative and quantitative research methodologies, delivering research projects, collaborating across disciplines, and publishing scholarly outcomes. 
+
+Han also brings comprehensive skills in developing project proposals, preparing tenders, executing contracts, managing budgets, and overseeing project implementation. In addition, Han has substantial experience in the creative application of design software to support both research activities and professional practice.</p>
+
+  <h2>Publications</h2>
+  <ul>
+    <li><strong>Cheng, H.</strong> (2021). “xxxxxxxx.”</li>
+    <li><strong>Cheng, H.</strong> (2020). “xxxxxxxx.”</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Email: drhanchengau@gmail.com</p>
+  <p>GitHub: <a href="https://github.com/drhancheng">drhancheng</a></p>
+</body>
+</html>
